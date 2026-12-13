@@ -6,7 +6,7 @@ use App\ConfigProvider;
 use Laminas\ConfigAggregator\ArrayProvider;
 use Laminas\ConfigAggregator\ConfigAggregator;
 use Laminas\ConfigAggregator\PhpFileProvider;
-use Webware\ProviderOrdering\ProviderOrderResolver;
+use Webware\ConfigManager\Provider\ProviderOrderResolver;
 
 // To enable or disable caching, set the `ConfigAggregator::ENABLE_CACHE` boolean in
 // `config/autoload/local.php`.

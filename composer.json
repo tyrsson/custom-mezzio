@@ -26,7 +26,7 @@
         "mezzio/mezzio-fastroute": "^3.14",
         "mezzio/mezzio-helpers": "^5.20",
         "mezzio/mezzio-laminasviewrenderer": "^3.0",
-        "webware/provider-ordering-preprocessor": "^1.0",
+        "webware/webware-configmanager-provider-ordering": "^1.0",
         "webware/webware-tools": "^2.1"
     },
     "require-dev": {
